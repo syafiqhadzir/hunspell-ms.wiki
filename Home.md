@@ -1,1 +1,2 @@
-Hunspell-MS: A Malay Dictionary Extension
+# Hunspell-MS: A Malay Dictionary Extension
+## Developers' Documentation
