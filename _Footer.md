@@ -1,1 +1,1 @@
-2019 (c) Syafiq Hadzir. Some Rights Reserved.
+Hunspell-MS 2019 © Syafiq Hadzir. Some Rights Reserved.
